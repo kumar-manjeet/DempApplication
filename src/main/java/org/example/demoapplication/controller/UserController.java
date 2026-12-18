@@ -41,5 +41,10 @@ public class UserController {
     public String getName(@RequestParam String name){
         return "Hello welcome to ci/cd pipeline tutorial!!"+name;
     }
+
+    @GetMapping("/getStatus")
+    public String getName(){
+        return "Hello welcome to ci/cd pipeline tutorial!!";
+    }
 }
 

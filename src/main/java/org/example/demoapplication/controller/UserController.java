@@ -37,9 +37,9 @@ public class UserController {
         return "User deleted successfully!";
     }
 
-    @GetMapping
-    public String getName(){
-        return "Hello welcome to ci/cd pipeline tutorial!!";
+    @PostMapping("/getName")
+    public String getName(@RequestParam String name){
+        return "Hello welcome to ci/cd pipeline tutorial!!"+name;
     }
 }
 

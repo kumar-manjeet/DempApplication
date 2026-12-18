@@ -36,5 +36,10 @@ public class UserController {
         userRepository.deleteById(id);
         return "User deleted successfully!";
     }
+
+    @GetMapping
+    public String getName(){
+        return "Hello welcome to ci/cd pipeline tutorial!!";
+    }
 }
 
